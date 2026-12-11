@@ -1,0 +1,92 @@
+.talk-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  border-radius: 10px;
+  background: var(--background-secondary);
+  max-width: 640px;
+}
+
+.talk-meta {
+  font-size: 0.8em;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.talk-date {
+  align-self: center;
+  font-size: 0.8em;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--background-modifier-border);
+  color: var(--text-muted);
+  margin: 4px 0;
+}
+
+.talk-system {
+  text-align: center;
+  font-size: 0.8em;
+  color: var(--text-muted);
+}
+
+.talk-message {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+/* 相手（左寄せ） */
+.talk-message.is-other {
+  align-items: flex-start;
+}
+
+/* 自分（右寄せ） */
+.talk-message.is-me {
+  align-items: flex-end;
+}
+
+.talk-sender {
+  font-size: 0.78em;
+  color: var(--text-muted);
+  padding-left: 4px;
+}
+
+.talk-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  max-width: 100%;
+}
+
+/* 自分の行は吹き出しを右、時刻を左に反転 */
+.talk-message.is-me .talk-row {
+  flex-direction: row-reverse;
+}
+
+.talk-bubble {
+  padding: 8px 12px;
+  border-radius: 14px;
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-width: 78%;
+}
+
+/* 自分の吹き出し色（LINE風の緑トーン） */
+.talk-message.is-me .talk-bubble {
+  background: rgba(6, 199, 85, 0.22);
+  border-color: rgba(6, 199, 85, 0.45);
+}
+
+.talk-bubble a {
+  text-decoration: underline;
+  word-break: break-all;
+}
+
+.talk-time {
+  font-size: 0.72em;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}

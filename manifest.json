@@ -1,0 +1,9 @@
+{
+  "id": "linetalk-viewer",
+  "name": "LineTalk Viewer",
+  "version": "0.1.0",
+  "minAppVersion": "1.0.0",
+  "description": "Render ```linetalk``` blocks as chat bubbles.",
+  "author": "roota5666",
+  "isDesktopOnly": false
+}
